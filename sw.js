@@ -1,8 +1,8 @@
 // Guarda la app (no los datos) para que abra al instante y también sin conexión.
 // vite.config.ts rellena la versión y la lista de archivos al compilar.
 const PREFIX = 'atr-wallet-';
-const CACHE = PREFIX + '6e59f5c5ce';
-const FILES = ["assets/SecurityModal-BFKTUP_Q.js","assets/Wallet-CGi2wLmS.js","assets/index-CKJd22_Y.css","assets/index-D-2c9C6f.js"];
+const CACHE = PREFIX + '496f99b3af';
+const FILES = ["assets/SecurityModal-DZLRsnDy.js","assets/Wallet-COGHpkcj.js","assets/index-CKJd22_Y.css","assets/index-q-AoIZoS.js"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'manifest.webmanifest', 'icons/icon-192.png', ...FILES])));
