@@ -31,6 +31,7 @@ lo que gastas y lo que recibes. El saldo se calcula solo y se ve igual en todos 
 <tr><td><b>Gasté / Recibí</b></td><td>Monto, categoría y listo. La fecha y la nota son opcionales.</td></tr>
 <tr><td><b>Cuentas</b></td><td>Tarjetas de débito y crédito, efectivo y ahorros, con pases de una a otra.</td></tr>
 <tr><td><b>Presupuesto</b></td><td>Un límite al mes por categoría, y un aviso cuando te pasas.</td></tr>
+<tr><td><b>Pagos cada mes</b></td><td>Suscripciones, renta o servicios que se descuentan solos en su fecha. Se quitan con un toque.</td></tr>
 <tr><td><b>Corregir el saldo</b></td><td>Escribe cuánto tienes de verdad y la diferencia queda anotada.</td></tr>
 <tr><td><b>Ocultar montos</b></td><td>Un toque en el ojo y nadie ve tus números.</td></tr>
 </table>
